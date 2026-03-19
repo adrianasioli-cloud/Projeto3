@@ -1,0 +1,28 @@
+html {
+
+}
+* { font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  margin: 3;
+  padding: 3;
+}
+
+.foto-perfil {
+    max-width: 300 px;
+    border-radius: 100%;
+}
+body {
+     min-height: 100vh;
+     background-color: #eee;
+    
+
+
+}
+header {
+     
+}
+
+section {
+
+
+}
